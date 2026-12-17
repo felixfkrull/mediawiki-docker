@@ -1,4 +1,4 @@
-FROM mediawiki:1.43.13
+FROM mediawiki:1.43.14
 
 RUN set -eux; \
         \
